@@ -1,0 +1,4 @@
+{
+  "summary": "Made the graffiti banner full-bleed by removing side padding and max-width so it spans edge-to-edge with no left/right gaps.",
+  "current_status": "Graffiti section now fills the full viewport width; refresh to confirm edges."
+}

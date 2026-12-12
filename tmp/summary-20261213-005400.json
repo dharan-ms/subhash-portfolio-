@@ -1,0 +1,4 @@
+{
+  "summary": "Added the motionsites background video behind the About Me section only, with a light dark overlay for text readability, and used a compressed 1080p web version for performance.",
+  "current_status": "About section now has a looping video background; heading, bullets, corner icons, and Contact button stay on top."
+}

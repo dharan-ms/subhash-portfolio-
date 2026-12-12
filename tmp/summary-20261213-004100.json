@@ -1,0 +1,4 @@
+{
+  "summary": "Cropped the empty black band from the bottom of the graffiti banner (~15% of the image) and regenerated desktop/mobile assets so only the artwork remains.",
+  "current_status": "Graffiti banner no longer includes the large empty black space under the graphic; hard refresh to see the tighter image."
+}

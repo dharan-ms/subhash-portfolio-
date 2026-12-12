@@ -1,0 +1,4 @@
+{
+  "summary": "Replaced the About paragraph with a 5-point bullet list and added vertical gaps (gap-6/8/10) plus staggered FadeIn for each point.",
+  "current_status": "About section now shows point-by-point bio content with clearer spacing; Contact button and heading unchanged."
+}

@@ -1,0 +1,4 @@
+{
+  "summary": "Replaced the front-page hero with the exact Downloads/Subhash_8K.png file (7680×4320 PNG, unmodified) as public/hero-frontpage.png and pointed HeroSection at it.",
+  "current_status": "Front page now serves the exact Subhash_8K artwork; hard refresh if the previous JPG is still cached."
+}

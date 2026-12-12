@@ -1,0 +1,4 @@
+{
+  "summary": "Added the Subhash graffiti banner after the manga section using optimized desktop/mobile JPEGs so it loads cleanly without the 17MB 8K PNG.",
+  "current_status": "Page order is Hero → Marquee → About → Projects → Manga → Graffiti banner."
+}

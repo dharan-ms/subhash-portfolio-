@@ -1,0 +1,4 @@
+{
+  "summary": "Added the provided character portrait into the hero center black space. Saved it as public/hero-portrait.png and restored the Magnet + FadeIn centered portrait layout with soft rounded corners for a clean look against the dark background.",
+  "current_status": "Hero now shows Subhash branding with the custom portrait centered between the heading and bottom bar; refresh to see it."
+}

@@ -1,0 +1,4 @@
+{
+  "summary": "Replaced the Threads SVG with the provided Threads logo image (public/icon-threads.png) in the contact socials row.",
+  "current_status": "Instagram and Threads now use custom image icons; X and Email still use SVG icons."
+}

@@ -1,0 +1,4 @@
+{
+  "summary": "Replaced the Instagram SVG with the provided 3D glossy Instagram logo image (public/icon-instagram.png) in the contact socials row.",
+  "current_status": "Instagram now uses the custom 3D icon asset; other social icons unchanged."
+}

@@ -1,0 +1,4 @@
+{
+  "summary": "Fully removed the Services section (component + data) from the app and dropped the Price/Services nav links from desktop and mobile navigation.",
+  "current_status": "Site flow is now Hero → Marquee → About → Projects with Services gone."
+}

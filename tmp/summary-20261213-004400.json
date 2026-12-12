@@ -1,0 +1,4 @@
+{
+  "summary": "Fixed project cards with a proper CSS grid so left stacked images and the tall right image share equal height and aligned bottoms, plus cleaned header vertical alignment and consistent gaps/padding.",
+  "current_status": "Project cards should now look evenly aligned with matching image edges and balanced spacing."
+}

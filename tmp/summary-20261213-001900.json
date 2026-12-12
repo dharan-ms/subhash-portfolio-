@@ -1,0 +1,4 @@
+{
+  "summary": "Fixed the broken manga image by replacing the 21MB 8K PNG (too large for browser decode) with clean optimized JPEGs (1.2MB desktop / 379KB mobile) and updating MangaSection to load those assets eagerly with proper sizing.",
+  "current_status": "Manga artwork after Projects should now display cleanly; hard refresh recommended."
+}

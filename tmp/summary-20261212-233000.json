@@ -1,0 +1,4 @@
+{
+  "summary": "Reduced the hero portrait size from up to 520px down to 160–280px, centered it in the mid hero gap, and kept it clear of the heading and bottom bar.",
+  "current_status": "Hero portrait should now sit at a balanced size in the black space without overlapping the SUBHASH heading."
+}

@@ -1,0 +1,4 @@
+{
+  "summary": "Removed the static hero image and replaced it with the exact Subhash_Animated_5sec.mp4 as a full-bleed looping muted autoplay video on the front page (public/hero-frontpage.mp4).",
+  "current_status": "Front page now plays the 5-second animated video; hard refresh if the old image still appears from cache."
+}

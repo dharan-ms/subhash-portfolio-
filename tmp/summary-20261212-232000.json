@@ -1,0 +1,4 @@
+{
+  "summary": "Diagnosed broken marquee images: motionsites.ai hashed GIF URLs now 404. Replaced all 21 assets with working R2 MP4 previews and switched MarqueeSection tiles from <img> to autoplaying muted looping <video> elements.",
+  "current_status": "Marquee should show animated previews again after refresh. Project/About image hosts were already returning 200."
+}

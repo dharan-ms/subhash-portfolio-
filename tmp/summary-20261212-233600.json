@@ -1,0 +1,4 @@
+{
+  "summary": "Replaced the old hero (gradient heading, tagline, Contact button, anime portrait) with a full-viewport front page using the provided Subhash artwork as an edge-to-edge cover image, keeping only the top nav for site navigation.",
+  "current_status": "Front page now shows the Musashi/SUBHASH collage exactly as the hero; remaining sections (marquee, about, services, projects) are unchanged."
+}

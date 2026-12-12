@@ -1,0 +1,4 @@
+{
+  "summary": "Replaced the front-page hero artwork with the new Itachi-themed image, upscaled to 7680px wide, and saved as public/hero-frontpage.jpg used by HeroSection.",
+  "current_status": "Front page now shows the new image; hard refresh recommended to clear the previous hero cache."
+}

@@ -1,0 +1,4 @@
+{
+  "summary": "Inserted a bold centered CONTACT heading in the gap between the manga and graffiti sections, wired #contact to it, and tightened surrounding padding.",
+  "current_status": "CONTACT now sits centered between the two end images; nav Contact link scrolls there."
+}

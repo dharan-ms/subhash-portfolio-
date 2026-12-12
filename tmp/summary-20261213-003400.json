@@ -1,0 +1,4 @@
+{
+  "summary": "Pulled the social icons row higher by removing graffiti bottom padding and reducing ContactSocials top spacing so it sits closer under the banner.",
+  "current_status": "Contact icons should appear nearer the graffiti banner with less empty black space above them."
+}

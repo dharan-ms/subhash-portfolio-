@@ -1,0 +1,4 @@
+{
+  "summary": "Prepared the site for deploy: production build passes with no TypeScript errors; removed unused heavy assets (public ~81MB → ~5.2MB); compressed hero/about videos and icons; optimized marquee (fewer mobile videos, pause when offscreen); simplified FadeIn; improved mobile project cards; added vercel.json + deploy README.",
+  "current_status": "Site is mobile-ready, faster, and deployable. Run npm run build (already green) then deploy to Vercel with output dist."
+}

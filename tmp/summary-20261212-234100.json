@@ -1,0 +1,4 @@
+{
+  "summary": "Kept the exact Subhash front-page artwork and upscaled it to 8K resolution (7680×5123) with lanczos. Deployed as public/hero-frontpage.jpg on the full-screen hero; also saved a PNG master. Note: source was 1024×683 so upscaling increases pixel size but cannot invent true optical detail.",
+  "current_status": "Front page uses the provided artwork at 8K dimensions; refresh hard (Cmd+Shift+R) to clear cached lower-res image."
+}

@@ -1,0 +1,4 @@
+{
+  "summary": "Replaced the Email SVG with the provided Gmail logo image (public/icon-email.png). All four contact icons now use custom image assets.",
+  "current_status": "Instagram, Threads, X, and Email all use the user-provided logo images in the contact strip."
+}

@@ -1,0 +1,4 @@
+{
+  "summary": "Removed the hero portrait image (and its Magnet wrapper) from HeroSection so the 3D character no longer appears on the landing page. Nav, heading, tagline, and Contact button remain.",
+  "current_status": "Jack portfolio still runs; hero no longer shows the centered portrait. Magnet component remains available unused by Hero."
+}

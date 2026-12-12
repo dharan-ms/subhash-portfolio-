@@ -1,0 +1,4 @@
+{
+  "summary": "Added the Subhash_Manga_8K artwork as a new MangaSection after Projects, with a lighter mobile image via picture/srcset for performance.",
+  "current_status": "Page order is now Hero → Marquee → About → Projects → Manga artwork."
+}

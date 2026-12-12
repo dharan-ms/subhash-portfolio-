@@ -1,0 +1,4 @@
+{
+  "summary": "Assigned distinct HD (2560px) images to all three projects: 01 keeps the blue-eyes artwork, 02 uses the provided red-eyes artwork, 03 uses a matching HD torn-paper eyes companion. Updated projects.ts to point each card at its own file.",
+  "current_status": "Projects 01–03 each have unique HD single images. If project 03 should use a specific user file instead of the generated companion, provide that image and it can be swapped."
+}

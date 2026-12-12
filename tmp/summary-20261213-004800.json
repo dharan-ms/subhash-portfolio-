@@ -1,0 +1,4 @@
+{
+  "summary": "Replaced the 3-image project gallery with a single clean full-width image layout using the provided artwork (project-main.jpg), removing internal gaps between image tiles.",
+  "current_status": "Each project card now shows one seamless image; flower collage grid is gone."
+}
