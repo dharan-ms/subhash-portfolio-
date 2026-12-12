@@ -1,0 +1,4 @@
+{
+  "summary": "Moved social icons into the gap between CONTACT and the graffiti image, tightened heading/social spacing, removed handle/name text under each icon, and kept Instagram/Threads/X/Email as clickable links (Instagram opens https://instagram.com/subhas.h__).",
+  "current_status": "Contact flow is CONTACT → social icons → graffiti banner. Instagram and other socials open in a new tab; email uses mailto."
+}

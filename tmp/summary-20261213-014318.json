@@ -1,0 +1,4 @@
+{
+  "summary": "Kept neon smoke video on the front-page hero. Refreshed only the bottom contact GraffitiSection banner from the 8K source (full frame, not the old cropped asset).",
+  "current_status": "Front page = neon smoke video. Graffiti SUBHASH banner = only under Contact/socials. Hard refresh if the old hero image is cached."
+}

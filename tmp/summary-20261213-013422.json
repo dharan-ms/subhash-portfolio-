@@ -1,0 +1,4 @@
+{
+  "summary": "Replaced the hero neon-smoke video with the Subhash graffiti static image. HeroSection now uses a picture/img (desktop + mobile JPEGs from the 8K banner) with the same full-bleed cover layout; video removed from the front page.",
+  "current_status": "Front page hero is the graffiti SUBHASH still. Hard refresh to clear any cached video."
+}

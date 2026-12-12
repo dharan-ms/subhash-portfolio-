@@ -1,6 +1,7 @@
 import AboutSection from './sections/AboutSection'
 import ContactHeading from './sections/ContactHeading'
 import ContactSocials from './sections/ContactSocials'
+import Footer from './sections/Footer'
 import GraffitiSection from './sections/GraffitiSection'
 import HeroSection from './sections/HeroSection'
 import MangaSection from './sections/MangaSection'
@@ -19,8 +20,9 @@ export default function App() {
       <ProjectsSection />
       <MangaSection />
       <ContactHeading />
-      <GraffitiSection />
       <ContactSocials />
+      <GraffitiSection />
+      <Footer />
     </main>
   )
 }

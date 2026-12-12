@@ -16,7 +16,7 @@ export default function GraffitiSection() {
             src="/subhash-graffiti.jpg"
             alt="Subhash graffiti banner"
             width={2560}
-            height={1055}
+            height={1054}
             loading="eager"
             decoding="async"
             className="block h-auto w-full max-w-none object-cover object-center"
