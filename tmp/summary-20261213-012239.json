@@ -1,0 +1,4 @@
+{
+  "summary": "Replaced the front-page hero video with Subhash_Neon_Smoke_8K_5sec.mp4 from Downloads. Encoded a web-friendly 2560×1440 version (~5.5MB) over public/hero-frontpage.mp4; HeroSection already points at that path so no code change was needed.",
+  "current_status": "Hero now plays the Neon Smoke 5-second loop. Hard refresh (Cmd+Shift+R) recommended to clear the previous cached video."
+}

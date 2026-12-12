@@ -1,0 +1,4 @@
+{
+  "summary": "Swapped project card images so project 01 now uses project-03.jpg and project 03 uses project-01.jpg; project 02 is unchanged.",
+  "current_status": "Projects section shows images in swapped 1st/3rd order; middle project image remains the same."
+}

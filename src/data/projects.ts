@@ -10,7 +10,7 @@ export const projects: Project[] = [
     number: '01',
     name: 'Nextlevel Studio',
     category: 'Client',
-    image: '/project-01.jpg',
+    image: '/project-03.jpg',
   },
   {
     number: '02',
@@ -22,6 +22,6 @@ export const projects: Project[] = [
     number: '03',
     name: 'Solaris Digital',
     category: 'Client',
-    image: '/project-03.jpg',
+    image: '/project-01.jpg',
   },
 ]
