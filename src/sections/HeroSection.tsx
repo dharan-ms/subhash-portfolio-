@@ -17,7 +17,7 @@ export default function HeroSection() {
 
       <div className="absolute inset-0 z-0">
         <video
-          src="/hero-neon-smoke.mp4"
+          src="/hero-tek-it.mp4"
           className="h-full w-full object-cover object-center"
           autoPlay
           muted
